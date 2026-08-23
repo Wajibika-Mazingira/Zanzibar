@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/wajibika-mazingira/',
+  base: '/Zanzibar/',
   server: { port: 5173 },
   build: {
     sourcemap: false,
